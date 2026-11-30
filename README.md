@@ -82,4 +82,6 @@ Below I've made a snippet you can use to integrate into [todo-comments.nvim] you
 
 ## Support
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vanstabholme)
+
 If this project saves you time, you can support its development on [Ko-fi](https://ko-fi.com/vanstabholme).
